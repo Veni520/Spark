@@ -1,0 +1,75 @@
+
+
+nav {
+  background: rgba(0, 0, 0, 0.7);
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav h2 {
+  margin: 0;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+}
+
+.book-section {
+  backdrop-filter: blur(10px);
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  margin: 30px;
+  border-radius: 15px;
+}
+
+.search-bar input {
+  padding: 10px;
+  width: 100%;
+  margin-bottom: 20px;
+  border: none;
+  border-radius: 10px;
+}
+
+.categories button {
+  margin: 5px;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 8px;
+  background-color: #3498db;
+ 
+  cursor: pointer;
+}
+
+.book-list {
+  margin-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.book-card {
+  background-color: rgba(255,255,255,0.2);
+  padding: 10px;
+  border-radius: 10px;
+  width: 180px;
+  backdrop-filter: blur(5px);
+}
+
+.add-book input, .add-book button {
+  padding: 10px;
+  margin: 5px;
+  border-radius: 8px;
+}
+body {
+  background: url('https://img.freepik.com/premium-photo/magical-library-filled-with-floating-books-kno_1022456-61120.jpg') no-repeat center center fixed;
+  background-size: cover;
+}

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Students – Spark Library</title>
+  <link rel="stylesheet" href="books-style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🎓 Students - Spark Library</h1>
+    </header>
+
+    <section class="student-section">
+      <button onclick="addStudent()">➕ Add New Student</button>
+
+      <div class="search-container">
+        <input
+          type="text"
+          id="studentSearchInput"
+          placeholder="🔍 Search students..."
+          autocomplete="off"
+          onkeyup="showStudentSuggestions()"
+        />
+        <ul id="studentSuggestions" class="suggestions-list"></ul>
+      </div>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Student ID</th>
+            <th>Name</th>
+            <th>Grade</th>
+            <th>Contact</th>
+          </tr>
+        </thead>
+        <tbody id="student-list">
+          <tr>
+            <td>S001</td>
+            <td>Mahendran Veni</td>
+            <td>12</td>
+            <td>0771234567</td>
+          </tr>
+          <tr>
+            <td>S002</td>
+            <td>Harisha</td>
+            <td>11</td>
+            <td>0712345678</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </div>
+
+  <script src="students.js"></script>
+</body>
+</html>

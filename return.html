@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Return Book – Spark Library</title>
+  <link rel="stylesheet" href="book-style.css" />
+</head>
+<body>
+  <div class="container">
+    <div id="successMsg" class="success-msg" style="display: none;">✅ Action completed successfully!</div>
+
+    <header>
+      <h1>🔄 Return Book - Spark Library</h1>
+    </header>
+
+    <section class="form-section">
+      <form id="returnForm" onsubmit="returnBook(event)">
+        <input type="text" id="studentNameReturn" placeholder="Student Name" required />
+        <input type="text" id="bookTitleReturn" placeholder="Book Title" required />
+        <input type="date" id="returnDate" required />
+        <button type="submit">🔁 Return Book</button>
+      </form>
+
+      <h3>Returned Books</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Student</th>
+            <th>Book</th>
+            <th>Return Date</th>
+          </tr>
+        </thead>
+        <tbody id="returnedList"></tbody>
+      </table>
+    </section>
+  </div>
+  <script src="return.js"></script>
+</body>
+</html>

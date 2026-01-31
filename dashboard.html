@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Spark Library Dashboard</title>
+  <link rel="stylesheet" href="dashboard-style.css">
+</head>
+<body>
+  <div class="dashboard">
+    <header>
+      <h1>📘 Spark Library</h1>
+      <p>“Books are a uniquely portable magic.” – Stephen King</p>
+    </header>
+    <section class="cards">
+      <div class="card" onclick="goTo('books.html')">
+        📚 <h2>Books</h2>
+        <p>View & manage books</p>
+      </div>
+      <div class="card" onclick="goTo('students.html')">
+        👩‍🎓 <h2>Students</h2>
+        <p>Manage student records</p>
+      </div>
+      <div class="card" onclick="goTo('issue.html')">
+        ✅ <h2>Issue Book</h2>
+        <p>Issue books to students</p>
+      </div>
+      <div class="card" onclick="goTo('return.html')">
+        🔄 <h2>Return Book</h2>
+        <p>Record returned books</p>
+      </div>
+      <div class="card logout" onclick="logout()">
+        🔓 <h2>Logout</h2>
+      </div>
+    </section>
+  </div>
+  <script src="dashboard.js"></script>
+</body>
+</html>
+

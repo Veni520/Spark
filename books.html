@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Books - Spark Library</title>
+  <link rel="stylesheet" href="book-style.css">
+</head>
+<body>
+  <nav>
+    <h2>Spark Library</h2>
+    <ul>
+      <li><a href="dashboard.html">Dashboard</a></li>
+      <li><a href="books.html" class="active">Books</a></li>
+      <li><a href="students.html">Students</a></li>
+    </ul>
+  </nav>
+
+  <section class="book-section">
+    <h1>Books Collection</h1>
+
+    <div class="search-bar">
+      <input type="text" id="searchInput" placeholder="Search books...">
+    </div>
+
+    <div class="categories">
+      <button onclick="filterBooks('all')">All</button>
+      <button onclick="filterBooks('Tamil')">Tamil</button>
+      <button onclick="filterBooks('Sinhala')">Sinhala</button>
+      <button onclick="filterBooks('English')">English</button>
+      <button onclick="filterBooks('IT')">IT</button>
+      <button onclick="filterBooks('Science')">Science</button>
+      <button onclick="filterBooks('Novels')">Novels</button>
+      <button onclick="filterBooks('Poem')">Poem</button>
+    </div>
+
+    <div class="book-list" id="bookList"></div>
+
+    <div class="add-book">
+      <input type="text" id="bookTitle" placeholder="Book Title">
+      <input type="text" id="bookCategory" placeholder="Category (e.g., IT)">
+      <button onclick="addBook()">Add Book</button>
+    </div>
+  </section>
+
+  <script src="book.js"></script>
+</body>
+</html>

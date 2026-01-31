@@ -1,0 +1,43 @@
+
+#searchInput {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  backdrop-filter: blur(6px);
+}
+
+#searchInput::placeholder {
+  color: #ddd;
+}
+
+.suggestions-list {
+  position: absolute;
+  top: 42px;  /* input height + margin */
+  left: 0;
+  right: 0;
+  background: rgba(0, 0, 0, 0.8);
+  border-radius: 0 0 8px 8px;
+  max-height: 150px;
+  overflow-y: auto;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  z-index: 1000;
+  color: white;
+  display: none;
+}
+
+.suggestions-list li {
+  padding: 10px;
+  cursor: pointer;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.suggestions-list li:hover {
+  background: rgba(255, 255, 255, 0.2);
+}

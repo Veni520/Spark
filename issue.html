@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Issue Book – Spark Library</title>
+  <link rel="stylesheet" href="books-style.css" />
+</head>
+<body>
+  <div class="container">
+    <div id="successMsg" class="success-msg" style="display: none;">✅ Action completed successfully!</div>
+
+    <header>
+      <h1>✅ Issue Book - Spark Library</h1>
+    </header>
+
+    <section class="form-section">
+      <form id="issueForm" onsubmit="issueBook(event)">
+        <input type="text" id="studentName" placeholder="Student Name" required />
+        <input type="text" id="bookTitle" placeholder="Book Title" required />
+        <input type="date" id="issueDate" required />
+        <button type="submit">📖 Issue Book</button>
+      </form>
+
+      <h3>Issued Books</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Student</th>
+            <th>Book</th>
+            <th>Issue Date</th>
+          </tr>
+        </thead>
+        <tbody id="issuedList"></tbody>
+      </table>
+    </section>
+  </div>
+  <script src="issue.js"></script>
+</body>
+</html>
